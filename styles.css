@@ -1,0 +1,291 @@
+body {
+    background-color: rgb(0,50,135);
+    margin: 0;
+    padding: 0;
+    
+}
+
+#cd {
+    width: 40%;
+    position: absolute;
+    left: 10%;
+    top: -15%;
+    padding-top: 5px;
+}
+
+#logo {
+    width: 50%;
+    position: absolute;
+    right: 10%;
+    top: 10%;
+      
+}
+
+
+p {
+    text-align: center;
+}
+
+
+#message {
+  background-color: #f6ebbe;
+  width: 1090px;
+  height: 140px;  
+  padding: 5px;
+  box-sizing: border-box;
+  padding-top: 20px;
+  position: absolute;
+  text-align: center;
+  right: 15%;
+  font-size: 18px;
+}
+
+.colors {
+    display: flex;
+    margin-top: 26em;
+    justify-content: center;
+    margin-bottom: 10px;
+  
+}
+
+.blue {
+    margin: 10px;
+    
+   
+}
+
+.blue img {
+    width: 120px;
+    height: 100px;
+}
+
+
+#background {
+    position: absolute;
+    height: 800px;
+    width: 100%;
+    top: 105%;
+    left: 0%;
+    object-fit: cover;
+
+}
+
+#sakura {
+    position: absolute;
+    height: 230px;
+    width: 280px;
+    top: 110%;
+    z-index: 2;
+    left: 12%;
+}
+
+#yunjin {
+    position: absolute;
+    height: 260px;
+    width: 330px;
+    top: 170%;
+    z-index: 2;
+    left: 18%;
+}
+
+#kazuha {
+    position: absolute;
+    height: 300px;
+    width: 380px;
+    top: 110%;
+    z-index: 2;
+    left: 61%;
+}
+
+#eunchae {
+    position: absolute;
+    height: 220px;
+    width: 280px;
+    top: 180%;
+    z-index: 2;
+    left: 65%;
+
+}
+
+#chaewon {
+    position: absolute;
+    height: 320px;
+    width: 420px;
+    top: 135%;
+    z-index: 3;
+    left: 35%;
+
+}
+
+#anagram {
+    position: absolute;
+    top: 190%;
+    left: 20%;
+    width: 60%;
+
+}
+
+
+#ch {
+    position: absolute;
+    top: 300%;
+    color: white;
+    left: 8%;
+    font-size: 50px;
+}
+
+#sk {
+    position: absolute;
+    top: 300%;
+    color: pink;
+    font-size: 50px;
+    left: 28%;
+
+}
+
+#jennifer {
+    position: absolute;
+    top: 300%;
+    color: rgb(12, 148, 12);
+    font-size: 50px;
+    left: 46%;
+}
+
+#kh {
+    position: absolute;
+    top: 300%;
+    color: rgb(227, 21, 48);
+    font-size: 50px;
+    left: 63%;
+    font-size: 50px;
+}
+
+#eu {
+    position: absolute;
+    top: 300%;
+    color: blue;
+    font-size: 50px;
+    left: 80%;
+
+}
+
+#credit {
+    position: absolute;
+    top: 330%;
+    left: 15%;
+    color: grey;
+    text-align: center;
+
+}
+
+#tomato {
+    position: absolute;
+    top: 350%;
+    height: 600px;
+    width: 600px;
+    align-items: center;
+    left: 30%;
+}
+
+#chshoes {
+    position: absolute;
+    top: 276%;
+    z-index: 2;
+    height: 250px;
+    width: 180px;
+    left: 9%;
+}
+
+#chshirt {
+    position: absolute;
+    top: 230%;
+    width: 280px;
+    height: 350px;
+    left: 5.5%;
+
+
+}
+
+#sk-pants {
+    position: absolute;
+    top: 250%;
+    width: 320px;
+    height: 380px;
+    left: 22%;
+
+}
+
+#sk-skirt {
+    position: absolute;
+    top: 225%;
+    width: 300px;
+    height: 300px;
+    left: 23%;
+
+}
+
+#eusunglasses {
+    position: absolute;
+    top: 205%;
+    width: 190px;
+    height: 200px;
+    left: 80%;
+
+}
+
+#eudress {
+    position: absolute;
+    top: 230%;
+    width: 220px;
+    height: 340px;
+    left: 79%;
+}
+
+#eushoes {
+    position: absolute;
+    top: 280%;
+    width: 190px;
+    height: 190px;
+    left: 80%;
+}
+
+#khshirt {
+    position: absolute;
+    top: 225%;
+    width: 220px;
+    height: 230px;
+    left: 61.5%;
+}
+
+#khskirt {
+    position: absolute;
+    top: 260%;
+    width: 220px;
+    height: 320px;
+    left: 62%;
+}
+
+#jenniferjacket {
+    position: absolute;
+    top: 220%;
+    width: 360px;
+    height: 430px;
+    left: 39%;
+}
+
+#jennifershorts {
+    position: absolute;
+    top: 240%;
+    width: 330px;
+    height: 465px;
+    left: 40%;
+
+}
+
+#jennifershoes {
+    position: absolute;
+    top: 275%;
+    width: 200px;
+    height: 200px;
+    left: 44%;
+}
